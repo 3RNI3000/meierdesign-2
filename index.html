@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta http-equiv="content-security-policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self' https:; connect-src 'self'; frame-src 'none'; form-action 'self' https://sendfox.com; base-uri 'none'">
+<title>Website-Entwurf Designstudio</title>
+<link rel="canonical" href="https://3rni3000.github.io/meierdesign-2/index.html">
+<meta property="og:title" content="Website-Entwurf Designstudio">
+<meta property="og:url" content="https://3rni3000.github.io/meierdesign-2/index.html">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="claude:search" content="Entwurf einer hellen One-Page-Website für ein Designstudio, das Salons, Studios und Praxen Logo, Drucksachen und Website zum Fixpreis gestaltet. Mit Hero-Bereich, Leistungen, Paketen, Ablauf, Portfolio, Blog, FAQ und Kontaktformular. Farben Elektroblau, Rosé, Limette und Magenta auf Weiss, Titel in Fraunces, Text in Plus Jakarta Sans. Ähnlich einer Agentur-Landingpage mit Paketpreisen.">
+<link rel="stylesheet" href="fonts/google-b91601f6.css">
+<style>
+/* VOICE: jung aber seriös, Du-Ton, humorvoll, verlässlicher Sparringpartner
+   IDEA: die Website als Moodboard eines Designstudios: Ebenen, die sich überlagern
+   PICTURE: Laden-Illustration vor Rosé-Block, Limette-Form, Magenta-Dreieck
+   COLOUR and TYPE: Weiss, Elektroblau, Rosé, Limette, Magenta, Nachtblau; Plus Jakarta Sans
+   LAYOUT: viel Weissraum, gesperrte Versalien als Etiketten, Outline-Typo, klare Buttons */
+:root{color-scheme:light;--bg:#fff;--ink:#101436;--blue:#2F5BFF;--rose:#FFE4EF;--lime:#C6F432;--mag:#D61F69;--line:#101436;--soft:#5A5E78}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0;font-family:var(--fh);font-weight:var(--hw);letter-spacing:var(--hl)}
+:root{--fh:'Fraunces',Georgia,serif;--hw:700;--hl:-.01em}
+h2,h3{font-weight:400}
+.hl{position:relative;z-index:0}.hl mark{background:none;color:inherit;position:relative;padding:0 .12em;white-space:nowrap}.hl mark::before{content:"";position:absolute;inset:.06em 0 0;background:var(--lime);z-index:-1}
+h2{font-size:clamp(32px,4.4vw,52px)}
+p{margin:0}
+p:not(.tag):not(.ov):not(.price):not(.brand):not(.h):not(.tg):not(.vert),li,address{-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.tag{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 28px;border:2px solid var(--line);font-weight:800;font-size:14px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;background:#fff;color:var(--ink);cursor:pointer;font-family:inherit}
+.btn.main{background:var(--blue);color:#fff}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+.btn{transition:transform .15s,box-shadow .15s}
+:focus-visible{outline:3px solid var(--mag);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:2px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);max-width:none}
+.logo{text-decoration:none;font-family:var(--fh);font-weight:700;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.01em;line-height:1;white-space:nowrap}
+.nav{display:flex;flex-wrap:wrap;gap:6px 26px;margin-left:auto}
+.nav a{text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:10px 0}
+.nav a:hover{color:var(--blue)}
+.top .btn{min-height:44px;padding:10px 18px;font-size:12px}
+.burger{display:none;align-items:center;justify-content:center;width:44px;height:44px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;padding:0;flex:none}
+.burger .ix{display:none}.burger[aria-expanded="true"] .im{display:none}.burger[aria-expanded="true"] .ix{display:block}
+.burger:hover{background:var(--lime)}
+@media(max-width:980px){
+.burger{display:inline-flex}
+.top .btn{margin-left:auto}
+.top .wrap{position:relative}
+.nav{display:none;position:absolute;left:0;right:0;top:100%;margin:2px 0 0;flex-direction:column;gap:0;background:#fff;border-bottom:2px solid var(--line);padding:8px max(5vw,16px) 20px;box-shadow:0 8px 0 rgba(16,20,54,.08)}
+.nav.open{display:flex;animation:navin .25s ease-out}
+.nav a{font-size:15px;padding:14px 0;border-bottom:1px solid rgba(16,20,54,.15)}
+.nav a:last-child{border-bottom:0}
+}
+@media(max-width:480px){.top .btn{padding:10px 12px;font-size:11px}.top .btn svg{display:none}}
+@keyframes navin{from{opacity:0;transform:translateY(-8px)}}
+</style>
+<header class="top">
+<div class="wrap">
+<a class="logo" href="#start">Meierdesign</a>
+<nav class="nav" id="mainnav" aria-label="Hauptnavigation">
+<a href="#leistungen">Leistungen</a><a href="#pakete">Pakete</a><a href="#portfolio">Portfolio</a><a href="ueber-mich.html">Über mich</a><a href="blog.html">Blog</a><a href="#kontakt">Kontakt</a>
+</nav>
+<a class="btn main" href="#kontakt"><svg viewBox="0 0 32 32" width="18" height="18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" aria-hidden="true"><path d="M2 6 L2 30 30 30 30 6 Z M2 15 L30 15 M7 3 L7 9 M13 3 L13 9 M19 3 L19 9 M25 3 L25 9" /></svg>Termin buchen</a><button class="burger" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mainnav"><svg class="im" viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3" aria-hidden="true"><path d="M4 8 L28 8 M4 16 L28 16 M4 24 L28 24"/></svg><svg class="ix" viewBox="0 0 32 32" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3" aria-hidden="true"><path d="M2 30 L30 2 M30 30 L2 2"/></svg></button>
+</div>
+</header>
+
+<style>
+.hero{position:relative;padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(56px,7vw,110px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(38px,5vw,62px);margin:18px 0 22px}
+.hero h1{position:relative;z-index:0}
+.hero h1 mark{background:none;color:inherit;position:relative;padding:0 .12em}
+.hero h1 mark::before{content:"";position:absolute;inset:.06em 0 0;background:var(--lime);z-index:-1}
+.hero .lead{font-size:clamp(17px,1.5vw,20px);max-width:36em;color:var(--ink)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero .note{margin-top:20px;font-size:14px;color:var(--soft)}
+.vert{position:fixed;z-index:15;left:max(1.4vw,8px);top:50%;margin:0;writing-mode:vertical-rl;transform:translateY(-50%) rotate(180deg);font-size:12px;font-weight:700;letter-spacing:.35em;text-transform:uppercase;color:#fff;mix-blend-mode:difference;pointer-events:none}
+.art{position:relative;width:100%;max-width:660px;justify-self:end;padding:7% 5% 9% 7%}
+.art .photo{position:relative;z-index:1;aspect-ratio:1600/1066;border:2px solid var(--line);box-shadow:10px 10px 0 var(--ink);container-type:inline-size;overflow:hidden;background:#101436}
+.art .photo>img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.scr{position:absolute;left:21.77%;top:21.05%;width:51.23%;height:48.02%;background:#fff;overflow:hidden;display:flex;flex-direction:column;color:var(--ink)}
+.scr .nb{display:flex;justify-content:space-between;align-items:center;padding:1.1cqw 1.8cqw;border-bottom:.18cqw solid var(--ink)}
+.scr .nb b{font-family:var(--fh);font-weight:700;font-size:1.5cqw;line-height:1}
+.scr .nb i{display:flex;gap:.9cqw}.scr .nb i span{display:block;width:2.6cqw;height:.45cqw;background:var(--ink);opacity:.75}
+.scr .nb i span:last-child{width:4.2cqw;height:1.4cqw;background:var(--blue);opacity:1}
+.scr .bd{flex:1;display:grid;grid-template-columns:1.25fr 1fr;gap:1.6cqw;padding:2cqw 1.8cqw}
+.scr .t{display:flex;flex-direction:column;gap:.9cqw}
+.scr .tg{font-size:.6cqw;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.scr .h{font-family:var(--fh);font-weight:700;font-size:2.15cqw;line-height:1.08;margin:0}
+.scr .h span{font-weight:400}.scr .h{position:relative;z-index:0}.scr .h mark{background:none;color:inherit;position:relative;padding:0 .1em}.scr .h mark::before{content:"";position:absolute;inset:.06em 0 0;background:var(--lime);z-index:-1}
+.scr .ln{display:grid;gap:.45cqw}.scr .ln span{display:block;height:.45cqw;background:#C9CBD8}.scr .ln span:last-child{width:70%}
+.scr .bt{align-self:flex-start;background:var(--blue);color:#fff;font-size:.62cqw;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:.7cqw 1.1cqw;border:.15cqw solid var(--ink)}
+.scr .pc{position:relative;background:var(--rose)}
+.scr .pc::before{content:"";position:absolute;left:14%;top:18%;width:62%;height:50%;background:#fff;border:.18cqw solid var(--ink)}
+.scr .pc::after{content:"";position:absolute;right:8%;bottom:8%;width:42%;aspect-ratio:1.6/1;background:var(--lime);border-radius:62% 38% 55% 45%/48% 62% 38% 52%}
+.art .blob{position:absolute;left:0;bottom:0;width:30%;aspect-ratio:1.6/1;background:var(--lime);border-radius:62% 38% 55% 45%/48% 62% 38% 52%;animation:float 6s ease-in-out infinite}
+.art svg.tri{position:absolute;right:0;top:0;width:18%;z-index:2}
+@keyframes float{50%{transform:translate(-6px,-10px) rotate(-4deg)}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.art{justify-self:center;max-width:560px}.vert{display:none}}
+</style>
+<section class="band hero" id="start">
+<p class="vert" aria-hidden="true">Logo · Print · Web</p>
+<div class="wrap">
+<div>
+<p class="tag">Für Salons, Studios und Praxen</p>
+<h1>Ein Auftritt, der zu dir passt. <span style="font-weight:400">Zum <mark>Fixpreis</mark> und ganz ohne Überraschungen.</span></h1>
+<p class="lead">Statt Flyer aus der Vorlage und einer Website von vorgestern bekommst du einen Auftritt, der auf einen Blick zeigt, wer du bist, und neue Kundschaft direkt zur Online-Buchung führt. Ein Logo macht dir heute auch eine KI. Ich mache daraus eine Marke, die zu deinem Betrieb passt: auf dem Terminkärtchen genauso wie auf dem Handy, druckfertig, eingerichtet und zum Fixpreis.</p>
+<div class="ctas"><a class="btn main" href="#pakete"><svg viewBox="0 0 32 32" width="18" height="18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" aria-hidden="true"><circle cx="24" cy="8" r="2" /> <path d="M2 18 L18 2 30 2 30 14 14 30 Z" /></svg>Design-Pakete entdecken</a><a class="btn" href="#portfolio"><svg viewBox="0 0 32 32" width="18" height="18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" aria-hidden="true"><path d="M29 17 L29 28 3 28 3 17 M2 8 L30 8 30 16 C30 16 24 20 16 20 8 20 2 16 2 16 L2 8 Z M16 22 L16 18 M20 8 C20 8 20 4 16 4 12 4 12 8 12 8" /></svg>Portfolio ansehen</a></div>
+<p class="note">Kostenloses Erstgespräch · Antwort innert [X] Arbeitstagen</p>
+</div>
+<figure class="art" style="margin:0">
+<div class="blob" aria-hidden="true"></div>
+<div class="photo">
+<img src="hero-laptop.jpg" alt="Laptop auf einem Tisch, auf dem Bildschirm der Website-Entwurf" width="1600" height="1066">
+<div class="scr" aria-hidden="true">
+<div class="nb"><b>Meierdesign</b><i><span></span><span></span><span></span><span></span></i></div>
+<div class="bd"><div class="t"><p class="tg">Für Salons, Studios und Praxen</p><p class="h">Ein Auftritt, der zu dir passt. <span>Zum <mark>Fixpreis</mark> und ganz ohne Überraschungen.</span></p><div class="ln"><span></span><span></span><span></span></div><span class="bt">Design-Pakete entdecken</span></div><div class="pc"></div></div>
+</div>
+</div>
+<svg class="tri" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,6 94,90 6,90" fill="none" stroke="#D61F69" stroke-width="3"/></svg>
+</figure>
+</div>
+</section>
+
+<style>
+.strip{background:var(--ink);color:#fff;overflow:hidden;border-block:2px solid var(--line)}
+.strip p{display:flex;gap:40px;white-space:nowrap;padding:18px 0;font-family:var(--fh);font-weight:400;font-size:clamp(18px,2.4vw,28px);letter-spacing:.12em;text-transform:uppercase;animation:run 28s linear infinite;width:max-content}
+.strip span:nth-child(even){color:var(--lime)}
+@keyframes run{to{transform:translateX(-50%)}}
+</style>
+<div class="strip" aria-hidden="true"><p><span>Logo</span><span>Drucksachen</span><span>Website</span><span>Illustration</span><span>Infografik</span><span>Online-Termine</span><span>Logo</span><span>Drucksachen</span><span>Website</span><span>Illustration</span><span>Infografik</span><span>Online-Termine</span></p></div>
+
+<style>
+.svc .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:48px}
+.svc .head p{color:var(--soft)}
+.grid5{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px}
+.card{border:2px solid var(--line);padding:28px 24px;background:#fff;display:flex;flex-direction:column;gap:12px}
+.card .ic{width:56px;height:56px;display:grid;place-items:center;border:2px solid var(--line)}
+.card h3{font-size:21px}
+.card p{font-size:15.5px;color:var(--soft)}
+.grid5 .card:nth-child(1):hover .star{fill:#2F5BFF}.card .star{transition:fill .3s}
+.grid5 .card:nth-child(1):hover .ic svg{animation:starspin .8s cubic-bezier(.3,1.4,.5,1) forwards}
+.card .pl{stroke-dasharray:14;stroke-dashoffset:14}
+.grid5 .card:nth-child(2):hover .ic svg{animation:printbump .25s ease-in-out 4}
+.grid5 .card:nth-child(2):hover .pl{animation:line .3s ease-out forwards}.grid5 .card:nth-child(2):hover .pl1{animation-delay:.2s}.grid5 .card:nth-child(2):hover .pl2{animation-delay:.55s}
+.card .sc{stroke-dasharray:22;stroke-dashoffset:22}
+.grid5 .card:nth-child(3):hover .sc{animation:line .3s ease-out forwards}.grid5 .card:nth-child(3):hover .sc1{animation-delay:.1s}.grid5 .card:nth-child(3):hover .sc2{animation-delay:.35s}.grid5 .card:nth-child(3):hover .sc3{animation-delay:.6s}
+.card .vd{stroke-dasharray:18;stroke-dashoffset:18}
+.grid5 .card:nth-child(4):hover .vpen{animation:vpen 1s ease-in-out}
+.grid5 .card:nth-child(4):hover .vd{animation:vdraw 1s ease-in-out forwards}
+.card .act{stroke-dasharray:70;stroke-dashoffset:0}.card .adot{opacity:0;transform-box:fill-box;transform-origin:center}
+.grid5 .card:nth-child(5):hover .act{animation:actdraw .8s ease-in-out}
+.grid5 .card:nth-child(5):hover .adot{animation:dotpop .35s ease-out .75s forwards}
+@keyframes starspin{0%{transform:none}60%{transform:rotate(144deg) scale(1.25)}100%{transform:rotate(144deg)}}
+@keyframes printbump{0%,100%{transform:none}50%{transform:translateY(-1.5px)}}
+@keyframes vpen{0%,100%{transform:none}15%{transform:translate(-3px,-3px) rotate(4deg)}30%{transform:translate(-6px,0)}45%{transform:translate(-9px,-3px) rotate(4deg)}60%{transform:translate(-12px,0)}}
+@keyframes vdraw{0%{stroke-dashoffset:18}60%,100%{stroke-dashoffset:0}}
+@keyframes actdraw{0%{stroke-dashoffset:70}100%{stroke-dashoffset:0}}
+@keyframes dotpop{0%{opacity:0;transform:scale(0)}70%{opacity:1;transform:scale(1.6)}100%{opacity:1;transform:scale(1)}}
+@media(max-width:760px){.svc .head{grid-template-columns:1fr}}
+</style>
+<section class="band svc" id="leistungen">
+<div class="wrap">
+<div class="head">
+<div><p class="tag">Leistungen</p><h2 class="hl" style="margin-top:14px">Alles, was <mark>dein Betrieb</mark> braucht, um gesehen zu werden</h2></div>
+<p>Ich gestalte nicht einfach ein Logo und dann ist Schluss. Marke, Drucksachen und Website entstehen aus einem Guss, damit dein Auftritt überall gleich stark wirkt: am Schaufenster, auf dem Terminkärtchen und auf dem Handy deiner Kundschaft.</p>
+</div>
+<div class="grid5">
+<article class="card"><div class="ic" style="background:var(--lime)"><svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="#101436" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path class="star" d="M16 2 L20 12 30 12 22 19 25 30 16 23 7 30 10 19 2 12 12 12 Z" /></svg></div><h3>Logo und Marke</h3><p>Ein frisches Logo, das zu dir passt und auch in klein funktioniert, mit Farben und Schriften als klarem Regelwerk.</p></article>
+<article class="card"><div class="ic" style="background:var(--rose)"><svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="#101436" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M7 25 L2 25 2 9 30 9 30 25 25 25 M7 19 L7 30 25 30 25 19 Z M25 9 L25 2 7 2 7 9 M22 14 L25 14" /><path class="pl pl1" d="M10 23 L22 23" stroke="#2F5BFF"/><path class="pl pl2" d="M10 27 L18 27" stroke="#2F5BFF"/></svg></div><h3>Drucksachen</h3><p>Visitenkarten, Terminkärtchen, Gutscheine, Flyer und Preislisten, eigenständig gestaltet und druckfertig.</p></article>
+<article class="card"><div class="ic" style="background:var(--blue)"><svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M10 29 C10 29 10 24 16 24 22 24 22 29 22 29 L10 29 Z M2 6 L2 23 30 23 30 6 2 6 Z" /><path class="sc sc1" d="M6 11 L20 11" stroke="#C6F432"/><path class="sc sc2" d="M6 15 L26 15" stroke="#C6F432"/><path class="sc sc3" d="M6 19 L14 19" stroke="#C6F432"/></svg></div><h3>Website mit Nutzerführung</h3><p>Klare Wege bis zur Online-Terminbuchung, damit Besucherinnen nicht nur schauen, sondern buchen.</p></article>
+<article class="card"><div class="ic" style="background:#fff"><svg style="overflow:visible" viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="#D61F69" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path class="vd" d="M3 30 q-3 -6 -6 0 t-6 0" stroke="#2F5BFF"/><g class="vpen"><path d="M30 7 L25 2 5 22 3 29 10 27 Z M21 6 L26 11 Z M5 22 L10 27 Z" /></g></svg></div><h3>Vektorillustrationen</h3><p>Eigene Illustrationen statt Stockfotos: dein Laden, deine Behandlungen, dein Quartier, gezeichnet in deinem Stil.</p></article>
+<article class="card"><div class="ic" style="background:var(--lime)"><svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="#101436" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path class="act" d="M4 16 L11 16 14 29 18 3 21 16 28 16" /><circle class="adot" cx="28" cy="16" r="2.5" fill="#2F5BFF" stroke="none"/></svg></div><h3>Infografiken</h3><p>Ablauf einer Behandlung, Pflegetipps oder Preise auf einen Blick, verständlich erklärt in einem Bild.</p></article>
+</div>
+</div>
+</section>
+
+<style>
+.why{background:var(--rose)}
+.why .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.outl{position:relative;z-index:0;margin:20px 0 0;font-size:clamp(32px,4.2vw,54px);font-family:var(--fh);font-weight:400;line-height:1.08;color:var(--ink)}
+
+.outl mark{background:none;color:inherit;position:relative;padding:0 .12em;white-space:nowrap}
+.outl mark::before{content:"";position:absolute;inset:.06em 0 0;background:var(--lime);z-index:-1}
+.por{margin:32px 0 0;max-width:360px;position:relative}
+.por::after{content:"";position:absolute;right:-18px;bottom:-18px;width:38%;aspect-ratio:1.6/1;background:var(--lime);border-radius:62% 38% 55% 45%/48% 62% 38% 52%;z-index:0}
+.por-img{position:relative;z-index:1;display:block;aspect-ratio:1/1;overflow:hidden;background:var(--ink);border:2px solid var(--line);box-shadow:10px 10px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.por-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transform-origin:55% 36%;transition:opacity .35s,transform .6s}
+.por-img img.c{opacity:0}
+.por-cta{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;background:var(--blue);color:#fff;border:2px solid var(--ink);font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:0;transform:translateY(16px);transition:opacity .3s,transform .35s}
+.por-img:hover,.por-img:focus-visible{transform:translate(-2px,-2px);box-shadow:12px 12px 0 var(--ink)}
+.por-img:hover img.c,.por-img:focus-visible img.c{opacity:1}
+.por-img:hover img,.por-img:focus-visible img{transform:scale(1.7)}
+.por-img:hover .por-cta,.por-img:focus-visible .por-cta{opacity:1;transform:none}
+@media(hover:none){.por-cta{opacity:1;transform:none}}
+.more-me{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);text-decoration:none}.more-me svg{transition:transform .2s}.more-me:hover svg{transform:translateX(4px)}
+.pts{display:grid;gap:18px}
+.pt{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;background:#fff;border:2px solid var(--line);padding:22px}
+.pt b{display:grid;place-items:center;width:52px;height:52px;background:var(--ink);color:#fff;font-size:20px}
+.pt h3{font-size:20px;margin-bottom:6px}
+.pt p{font-size:15.5px;color:var(--soft)}
+.pt b svg{transition:transform .2s}
+.pt:nth-child(1):hover b svg{animation:swing 1s ease-in-out;transform-origin:30% 20%}
+.pt:nth-child(2):hover b svg{animation:zap .6s ease-out}
+.pt:nth-child(3):hover b svg{animation:spin .9s cubic-bezier(.5,0,.3,1.3)}
+.pt:nth-child(4) b svg path{stroke-dasharray:44;stroke-dashoffset:0}
+.pt:nth-child(4):hover b svg path{animation:redraw .6s ease-out}
+@keyframes swing{0%{transform:rotate(0)}20%{transform:rotate(-22deg)}40%{transform:rotate(16deg)}60%{transform:rotate(-9deg)}80%{transform:rotate(4deg)}100%{transform:rotate(0)}}
+@keyframes zap{0%{transform:none;opacity:1}15%{transform:scale(1.35) rotate(-8deg);opacity:.3}30%{transform:scale(1.35) rotate(8deg);opacity:1}45%{transform:scale(1.2) translateX(-2px);opacity:.4}60%{transform:scale(1.2) translateX(2px);opacity:1}100%{transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes redraw{0%{stroke-dashoffset:44}100%{stroke-dashoffset:0}}
+@media(max-width:820px){.why .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band why">
+<div class="wrap">
+<div><p class="tag">Warum mit mir</p><h2 class="outl">Nur 1<br><mark>Ansprechpartner</mark>.</h2><p style="margin-top:24px;max-width:30em">Kein Agentur-Pingpong, kein Fachchinesisch. Du hast eine Person, die dein Projekt von der ersten Skizze bis zur fertigen Website kennt.</p><a class="more-me" href="ueber-mich.html">Mehr über mich <svg viewBox="0 0 32 32" width="18" height="18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" aria-hidden="true"><path d="M22 6 L30 16 22 26 M30 16 L2 16"/></svg></a><figure class="por"><a class="por-img" href="#kontakt"><img src="portrait-rose.jpg" alt="Patrick Meier vor einem Altstadthaus, mit Kaffee und Unterlagen" width="900" height="900" loading="lazy"><img class="c" src="portrait-c.jpg" alt="" width="900" height="900" loading="lazy"><span class="por-cta"><svg viewBox="0 0 32 32" width="18" height="18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" aria-hidden="true"><path d="M2 26 L30 26 30 6 2 6 Z M2 6 L16 16 30 6" /></svg>Kontakt aufnehmen</span></a></figure></div>
+<div class="pts">
+<div class="pt"><b aria-hidden="true"><svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><circle cx="24" cy="8" r="2" /> <path d="M2 18 L18 2 30 2 30 14 14 30 Z" /></svg></b><div><h3>Fixpreis statt Stundenzähler</h3><p>Du weisst vorher, was es kostet. Zusätzliche Korrekturschlaufen sind im Paket geregelt, nicht in der Schlussrechnung.</p></div></div>
+<div class="pt"><b aria-hidden="true" style="background:var(--blue)"><svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M18 13 L26 2 8 13 14 19 6 30 24 19 Z" /></svg></b><div><h3>Agil und unkompliziert</h3><p>Kurze Abstimmungen, schnelle Entwürfe, Feedback per Kommentar. Du entscheidest, ich setze um.</p></div></div>
+<div class="pt"><b aria-hidden="true" style="background:var(--mag)"><svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M29 16 C29 22 24 29 16 29 8 29 3 22 3 16 3 10 8 3 16 3 21 3 25 6 27 9 M20 10 L27 9 28 2" /></svg></b><div><h3>Gestaltung, die bleibt</h3><p>Zeitloses Design statt Wegwerf-Trends. Dein Auftritt soll in fünf Jahren noch stimmen.</p></div></div>
+<div class="pt"><b aria-hidden="true" style="background:var(--lime);color:var(--ink)"><svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M2 20 L12 28 30 4" /></svg></b><div><h3>Wertig bis ins Detail</h3><p>Von der Visitenkarte bis zum Buchungsbutton: Alles sieht aus, als gehöre es zusammen. Weil es zusammengehört.</p></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;margin-top:48px;align-items:stretch}
+.pack{border:2px solid var(--line);padding:32px 28px;display:flex;flex-direction:column;gap:18px;background:#fff;position:relative}
+.pack.star{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pack.star .btn{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.pack .flag{position:absolute;top:-16px;left:24px;background:var(--mag);color:#fff;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px}
+.pack h3{font-size:26px}
+.price{font-size:clamp(30px,3vw,38px);font-family:var(--fh);font-weight:var(--hw);white-space:nowrap}
+.price small{font-size:15px;font-weight:600}
+.pack p,.pack li{-webkit-hyphens:manual;hyphens:manual}
+.pack ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;flex:1}
+.pack li{padding-left:30px;position:relative;font-size:15.5px}
+.pack li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;background:var(--lime);border:2px solid currentColor}
+@keyframes hop{0%{transform:none}14%{transform:translateY(1px) scale(1.3,.7)}34%{transform:translateY(-12px) scale(.9,1.1)}44%{transform:translateY(-12px) scale(1.35);background:var(--mag)}50%{transform:translateY(-12px) scale(0);opacity:0}74%{transform:translateY(-12px) scale(0);opacity:0}84%{transform:translateY(-4px) scale(1.2);opacity:1}92%{transform:translateY(0) scale(.92,1.08)}100%{transform:none}}
+@keyframes burst{0%,46%{opacity:0;box-shadow:0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime),0px 0px 0 var(--mag)}52%{opacity:1;box-shadow:13px 0px 0 var(--lime),-13px 0px 0 var(--mag),0px -13px 0 var(--blue),0px 13px 0 var(--lime),9px 9px 0 var(--mag),-9px 9px 0 var(--blue),9px -9px 0 var(--lime),-9px -9px 0 var(--mag)}66%{opacity:1;box-shadow:19px 0px 0 var(--lime),-19px 0px 0 var(--mag),0px -19px 0 var(--blue),0px 19px 0 var(--lime),14px 14px 0 var(--mag),-14px 14px 0 var(--blue),14px -14px 0 var(--lime),-14px -14px 0 var(--mag);transform:translateY(-12px) rotate(90deg)}82%{opacity:1;box-shadow:0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime),0px 0px 0 var(--mag);transform:translateY(-6px) rotate(180deg)}86%,100%{opacity:0;box-shadow:0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime),0px 0px 0 var(--mag)}}
+.pack li::before{transform-origin:50% 60%}
+.pack .ck{position:absolute;left:0;top:7px;width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;z-index:1}
+.pack .ck path{stroke-dasharray:44;stroke-dashoffset:44;transition:stroke-dashoffset .35s ease-out}
+.pack li:hover .ck path{animation:draw .35s ease-out 1.05s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pack li.done .ck path{stroke-dashoffset:0;animation:none}
+.pack li.done:hover::before,.pack li.done:hover::after{animation:none}
+.pack li::after{content:"";position:absolute;left:7px;top:14px;width:4px;height:4px;opacity:0;transform:translateY(-12px);pointer-events:none}
+.pack li:hover::before{animation:hop 1.1s cubic-bezier(.3,1.3,.5,1) both}
+.pack li:hover::after{animation:burst 1.1s ease-out both}
+
+.pack .btn{width:100%}
+.pack .btn{position:relative}
+.pack .btn::after{content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;margin:-2.5px 0 0 -2.5px;opacity:0;pointer-events:none}
+.pack .btn:hover,.pack .btn:focus-visible{animation:btnpop .85s cubic-bezier(.3,1.3,.5,1) both}
+.pack .btn:hover::after,.pack .btn:focus-visible::after{animation:btnburst .85s ease-out both}
+@keyframes btnpop{0%{transform:none}18%{transform:translateY(1px) scale(1.03,.92)}38%{transform:translateY(-6px) scale(.98,1.04)}50%{transform:translateY(-6px) scale(1.05)}58%{transform:translateY(-6px) scale(.86);opacity:.35}74%{transform:translateY(-4px) scale(1.03);opacity:1}88%{transform:translate(-2px,-1px) scale(.99,1.01)}100%{transform:translate(-2px,-2px)}}
+@keyframes btnburst{0%,50%{opacity:0;box-shadow:0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime)}58%{opacity:1;box-shadow:112px 0px 0 var(--lime),-112px 0px 0 var(--mag),75px -26px 0 var(--blue),-75px 26px 0 var(--lime),75px 26px 0 var(--mag),-75px -26px 0 var(--blue),30px -30px 0 var(--lime),-30px 30px 0 var(--mag),30px 30px 0 var(--blue),-30px -30px 0 var(--lime)}68%{opacity:1;box-shadow:150px 0px 0 var(--lime),-150px 0px 0 var(--mag),100px -34px 0 var(--blue),-100px 34px 0 var(--lime),100px 34px 0 var(--mag),-100px -34px 0 var(--blue),40px -40px 0 var(--lime),-40px 40px 0 var(--mag),40px 40px 0 var(--blue),-40px -40px 0 var(--lime)}84%{opacity:.8;box-shadow:0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime)}88%,100%{opacity:0;box-shadow:0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime),0px 0px 0 var(--mag),0px 0px 0 var(--blue),0px 0px 0 var(--lime)}}
+.hint{margin-top:22px;font-size:14px;color:var(--soft)}
+</style>
+<section class="band" id="pakete">
+<div class="wrap">
+<p class="tag">Design-Pakete</p>
+<h2 class="hl" style="margin-top:14px;max-width:16em">Drei Pakete, <mark>ein fester Preis.</mark> Du wählst, wie viel Auftritt du brauchst.</h2>
+<div class="pk">
+<article class="pack"><h3>Start</h3><p style="opacity:.8">Für den Neustart: Dein Betrieb bekommt ein Gesicht.</p><p class="price">CHF 900</p><ul><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Logo in 2 Entwürfen, 2 Korrekturschlaufen</li><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Farben und Schriften als Kurz-Styleguide</li><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Visitenkarten und Terminkärtchen</li><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Logo-Dateien für Print und Web</li></ul><a class="btn" href="#kontakt">Start anfragen</a></article>
+<article class="pack star"><span class="flag">Meistgewählt</span><h3>Auftritt</h3><p style="opacity:.85">Marke, Drucksachen und Website mit Online-Terminbuchung.</p><p class="price">CHF 1'600</p><ul><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Alles aus «Start»</li><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Gutscheine, Flyer und Preisliste</li><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Website mit bis zu 3 Seiten</li><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Online-Terminbuchung eingebunden</li><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Google-Unternehmensprofil eingerichtet</li></ul><a class="btn" href="#kontakt">Auftritt anfragen</a></article>
+<article class="pack"><h3>Komplett</h3><p style="opacity:.8">Für alle, die richtig auffallen wollen.</p><p class="price">CHF 3'200</p><ul><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Alles aus «Auftritt»</li><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Bis zu 3 eigene Vektorillustrationen</li><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Infografik, zum Beispiel zu deinem Behandlungsablauf</li><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Vorlagen für Social Media</li><li><svg class="ck" viewBox="-5 -5 42 42" aria-hidden="true"><path d="M2 20 L12 28 30 4"/></svg>Schaufenster- oder Schildgestaltung</li></ul><a class="btn" href="#kontakt">Komplett anfragen</a></article>
+</div>
+<p class="hint">Alle Preise als Fixpreis. Entwurf: «Meistgewählt» erst verwenden, wenn es stimmt.</p>
+</div>
+</section>
+
+<style>
+.steps{background:#F6F7FF;border-block:2px solid var(--line)}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;margin-top:44px;border:2px solid var(--line);background:#fff}
+.st li{list-style:none;padding:28px 24px;border-right:2px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.st li:last-child{border-right:0}
+.st .n{font-size:48px;font-family:var(--fh);font-weight:var(--hw);color:var(--blue);line-height:1}
+.st .stp{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.st .ic{display:grid;place-items:center;flex:none}
+.st h3{font-size:20px}
+.st li:nth-child(1):hover .ic svg{animation:pop .4s ease-out;transform-origin:30% 90%}
+.st .tl{stroke:#2F5BFF;stroke-dasharray:20;stroke-dashoffset:20}
+.st li:nth-child(1):hover .tl{animation:line .3s ease-out forwards}
+.st li:nth-child(1):hover .tl1{animation-delay:.25s}.st li:nth-child(1):hover .tl2{animation-delay:.5s}.st li:nth-child(1):hover .tl3{animation-delay:.75s}
+@keyframes pop{0%,100%{transform:none}40%{transform:scale(1.15)}}
+@keyframes line{to{stroke-dashoffset:0}}
+.st .doodle{stroke-dasharray:40;stroke-dashoffset:40}
+.st li:nth-child(2):hover .pen{animation:penmove 1.3s ease-in-out}
+.st li:nth-child(2):hover .doodle{animation:doodle 1.3s ease-in-out forwards}
+.st .k1,.st .k2,.st .k3{transition:stroke .2s}
+.st li:nth-child(3):hover .k1,.st li:nth-child(3):hover .k2,.st li:nth-child(3):hover .k3{stroke:#2F5BFF;stroke-width:3.5}
+.st li:nth-child(3):hover .k1{animation:k1 .9s ease-in-out}
+.st li:nth-child(3):hover .k2{animation:k2 .9s ease-in-out}
+.st li:nth-child(3):hover .k3{animation:k3 .9s ease-in-out}
+.st li:nth-child(4):hover .plane{animation:fly .9s ease-in-out}
+.st .sl{opacity:0}
+.st li:nth-child(4):hover .sl{animation:trail .9s ease-out}
+@keyframes trail{0%{opacity:0;transform:none}15%{opacity:1;transform:translate(2px,-2px)}38%{opacity:0;transform:translate(14px,-14px)}60%{opacity:0;transform:translate(-8px,8px)}82%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes penmove{0%,100%{transform:none}9%{transform:translate(-3.5px,-2.5px) rotate(4deg)}18%{transform:translate(-7px,0)}27%{transform:translate(-10.5px,-2.5px) rotate(4deg)}36%{transform:translate(-14px,0)}45%{transform:translate(-17.5px,-2.5px) rotate(4deg)}54%{transform:translate(-21px,0)}63%{transform:translate(-24.5px,-2.5px) rotate(4deg)}72%{transform:translate(-28px,0)}}
+@keyframes doodle{0%{stroke-dashoffset:40}72%,100%{stroke-dashoffset:0}}
+@keyframes k1{0%,100%{transform:none}40%{transform:translateX(-16px)}70%{transform:translateX(2px)}}
+@keyframes k2{0%,100%{transform:none}40%{transform:translateX(16px)}70%{transform:translateX(-2px)}}
+@keyframes k3{0%,100%{transform:none}40%{transform:translateX(-10px)}70%{transform:translateX(2px)}}
+@keyframes fly{0%{transform:none;opacity:1}40%{transform:translate(22px,-22px) scale(.7);opacity:0}41%{transform:translate(-22px,22px) scale(.7);opacity:0}80%{transform:translate(2px,-2px);opacity:1}100%{transform:none}}
+.st p{font-size:15.5px;color:var(--soft)}
+@media(max-width:960px){.st li{border-right:0;border-bottom:2px solid var(--line)}.st li:last-child{border-bottom:0}}
+</style>
+<section class="band steps">
+<div class="wrap">
+<p class="tag">So läuft es ab</p>
+<h2 style="margin-top:14px">In vier Schritten zum neuen Auftritt</h2>
+<ol class="st" style="padding:0">
+<li><div class="stp"><span class="n" aria-hidden="true">1</span><span class="ic" aria-hidden="true"><svg viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="#101436" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M2 4 L30 4 30 22 16 22 8 29 8 22 2 22 Z" /><path class="tl tl1" d="M7 9 L25 9"/><path class="tl tl2" d="M7 13 L22 13"/><path class="tl tl3" d="M7 17 L16 17"/></svg></span></div><h3>Kennenlernen</h3><p>30 Minuten Gespräch, vor Ort oder per Video. Du erzählst, ich höre zu und stelle die richtigen Fragen.</p></li>
+<li><div class="stp"><span class="n" aria-hidden="true">2</span><span class="ic" aria-hidden="true"><svg style="overflow:visible" viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="#101436" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path class="doodle" d="M3 30 q-3.5 -5 -7 0 t-7 0 t-7 0 t-7 0" stroke="#2F5BFF" stroke-width="2.5"/><g class="pen"><path d="M30 7 L25 2 5 22 3 29 10 27 Z M21 6 L26 11 Z M5 22 L10 27 Z"/></g></svg></span></div><h3>Entwürfe</h3><p>Du bekommst zwei Richtungen zur Auswahl und sagst, was dir gefällt und was nicht.</p></li>
+<li><div class="stp"><span class="n" aria-hidden="true">3</span><span class="ic" aria-hidden="true"><svg viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="#101436" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M28 6 L4 6 M28 16 L4 16 M28 26 L4 26"/><path class="k1" d="M24 3 L24 9"/><path class="k2" d="M8 13 L8 19"/><path class="k3" d="M20 23 L20 29"/></svg></span></div><h3>Feinschliff</h3><p>Wir verfeinern die gewählte Richtung, bis sie sitzt. Die Korrekturschlaufen sind im Fixpreis drin.</p></li>
+<li><div class="stp"><span class="n" aria-hidden="true">4</span><span class="ic" aria-hidden="true"><svg style="overflow:visible" viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="#101436" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><g class="sl" stroke="#2F5BFF" stroke-width="2.5"><path d="M4 22 L-4 30"/><path d="M9 27 L3 33"/><path d="M-1 17 L-7 23"/></g><g class="plane"><path d="M2 16 L30 2 16 30 12 20 Z M30 2 L12 20" /></g></svg></span></div><h3>Los geht’s</h3><p>Druckdaten, Website online, Buchung aktiv. Du kannst sofort durchstarten.</p></li>
+</ol>
+<div style="text-align:center;margin-top:32px"><a class="btn main" href="#kontakt">Start anfragen</a></div>
+</div>
+</section>
+
+<style>
+.pf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px;margin-top:44px}
+.work{border:2px solid var(--line);background:#fff;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.work:hover,.work:focus-within{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+.work .pic{position:relative;aspect-ratio:4/3;flex:1 0 auto;border-bottom:2px solid var(--line);overflow:hidden;transition:border-color .3s}
+.work .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:opacity .35s,transform .5s}
+.work .pic img.c{opacity:0}
+.work .ov{position:absolute;left:16px;bottom:16px;right:16px;margin:0;font-family:var(--fh);font-weight:400;font-size:clamp(22px,2.2vw,28px);line-height:1.1;color:var(--ink);opacity:0;transform:translateY(24px);transition:opacity .3s,transform .35s}
+.work .ov span{background:#fff;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:.08em .3em}
+.work .tx{display:grid;grid-template-rows:1fr;transition:grid-template-rows .35s,opacity .2s}
+.work .tx>div{min-height:0;overflow:hidden;padding:20px 22px;display:flex;flex-direction:column;gap:6px;transition:padding .35s}
+.work h3{font-size:19px}
+.work p{font-size:14.5px;color:var(--soft)}
+.work:hover .pic img.c,.work:focus-within .pic img.c{opacity:1}
+.work:hover .pic img,.work:focus-within .pic img{transform:scale(1.03)}
+.work:hover .pic,.work:focus-within .pic{border-bottom-width:0}
+.work:hover .ov,.work:focus-within .ov{opacity:1;transform:none}
+.work:hover .tx,.work:focus-within .tx{grid-template-rows:0fr;opacity:0}
+.work:hover .tx>div,.work:focus-within .tx>div{padding-block:0}
+.sample{font-size:13px;color:var(--soft);margin-top:18px}
+</style>
+<section class="band" id="portfolio">
+<div class="wrap">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px"><div><p class="tag">Portfolio</p><h2 style="margin-top:14px">Ausgewählte Arbeiten</h2></div><a class="btn" href="#portfolio">Alle Projekte</a></div>
+<div class="pf">
+<article class="work" tabindex="0"><div class="pic" style="background:var(--rose)"><img src="work-salon.jpg" alt="Frisierplatz in einem Coiffeursalon mit Spiegel, Regalen und Stuhl" loading="lazy" width="1200" height="900"><img class="c" src="work-salon-c.jpg" alt="" loading="lazy" width="1200" height="900"><p class="ov" aria-hidden="true"><span>Coiffeursalon in der Altstadt</span></p></div><div class="tx"><div><p class="tag" style="font-size:11px">Logo · Drucksachen</p><h3>Coiffeursalon in der Altstadt</h3><p>Monogramm, Terminkärtchen und Gutscheine in einem Look.</p></div></div></article>
+<article class="work" tabindex="0"><div class="pic" style="background:var(--lime)"><img src="work-physio.jpg" alt="Physiotherapeut behandelt ein Knie mit den Händen" loading="lazy" width="1200" height="900"><img class="c" src="work-physio-c.jpg" alt="" loading="lazy" width="1200" height="900"><p class="ov" aria-hidden="true"><span>Physiotherapiepraxis</span></p></div><div class="tx"><div><p class="tag" style="font-size:11px">Website · Online-Buchung</p><h3>Physiotherapiepraxis</h3><p>Website mit klarer Nutzerführung bis zur Terminbuchung.</p></div></div></article>
+<article class="work" tabindex="0"><div class="pic" style="background:#E9EDFF"><img src="work-kosmetik.jpg" alt="Gesichtsbehandlung mit Maske im Kosmetikstudio" loading="lazy" width="1200" height="900"><img class="c" src="work-kosmetik-c.jpg" alt="" loading="lazy" width="1200" height="900"><p class="ov" aria-hidden="true"><span>Kosmetikstudio</span></p></div><div class="tx"><div><p class="tag" style="font-size:11px">Infografik · Illustration</p><h3>Kosmetikstudio</h3><p>Pflegeroutine als Infografik für Website und Schaufenster.</p></div></div></article>
+</div>
+<p class="sample">Beispielprojekte als Platzhalter, bis echte Arbeiten mit Einwilligung der Kundschaft vorliegen. Fotos: Anna Nekrashevich, Pexels (Header); Kawe Rodrigues, Unsplash (Coiffeursalon); Funkcinės terapijos centras, Pexels (Physiotherapie); Kimia Kazemi, Unsplash (Kosmetikstudio).</p>
+</div>
+</section>
+
+<style>
+.bs{background:var(--ink);color:#fff}
+.bs .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.box{border:2px solid #fff;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:16px}
+.box h2{font-size:clamp(28px,3.2vw,40px)}
+.box ul{margin:0;padding:0;list-style:none;display:grid;gap:0}
+.box li{border-top:1px solid rgba(255,255,255,.35);padding:14px 0;display:flex;justify-content:space-between;gap:16px;font-size:16px}
+.box li span:last-child{white-space:nowrap;color:var(--lime);font-weight:700}
+.box .btn{align-self:flex-start;background:transparent;color:#fff;border-color:#fff}
+.box .btn:hover{box-shadow:4px 4px 0 var(--lime)}
+@media(max-width:820px){.bs .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band bs">
+<div class="wrap">
+<div class="box" id="blog"><p class="tag" style="color:var(--lime)">Blog</p><h2>Tipps für deinen Auftritt</h2><ul><li><span>Warum dein Logo auch auf einem Terminkärtchen funktionieren muss</span><span>Beitrag</span></li><li><span>Online-Terminbuchung: So findet dich neue Kundschaft auch nach Feierabend</span><span>Beitrag</span></li><li><span>Fünf Drucksachen, die jeder Salon braucht</span><span>Beitrag</span></li></ul><a class="btn" href="blog.html">Zum Blog</a></div></div>
+</section>
+
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px)}
+details{border-bottom:2px solid var(--line);padding:6px 0}
+details:first-of-type{border-top:2px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-weight:700;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:24px;height:24px;background:var(--blue);-webkit-mask:url("data:image/svg+xml,%3Csvg%20id%3D%22i-plus%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%20%3Cpath%20d%3D%22M16%202%20L16%2030%20M2%2016%20L30%2016%22%20/%3E%20%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20id%3D%22i-plus%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%20%3Cpath%20d%3D%22M16%202%20L16%2030%20M2%2016%20L30%2016%22%20/%3E%20%3C/svg%3E") center/contain no-repeat}
+details[open] summary::after{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20id%3D%22i-minus%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%20%3Cpath%20d%3D%22M2%2016%20L30%2016%22%20/%3E%20%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20id%3D%22i-minus%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%20%3Cpath%20d%3D%22M2%2016%20L30%2016%22%20/%3E%20%3C/svg%3E")}
+details p{padding:0 0 20px;color:var(--soft);max-width:40em}
+@media(max-width:820px){.faq .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band faq">
+<div class="wrap">
+<div><p class="tag">Fragen</p><h2 style="margin-top:14px">Gut zu wissen</h2></div>
+<div>
+<details><summary>Was ist im Fixpreis enthalten?</summary><p>Alles, was im Paket steht, inklusive der genannten Korrekturschlaufen. Möchtest du später mehr, bekommst du vorher eine Offerte, nie eine Überraschung auf der Rechnung.</p></details>
+<details><summary>Wie lange dauert es?</summary><p>Das hängt vom Paket ab. Den genauen Zeitplan legen wir im Erstgespräch fest: [Dauer pro Paket ergänzen].</p></details>
+<details><summary>Welches Buchungssystem nutzt du?</summary><p>Ich binde das System ein, das zu deinem Betrieb passt, auch eines, das du schon nutzt.</p></details>
+<details><summary>Gehören mir die Logo-Dateien?</summary><p>Ja. Du erhältst alle Dateien für Print und Web. Die Nutzungsrechte sind im Vertrag klar geregelt.</p></details>
+<details><summary>Kann ich auch nur eine Website haben?</summary><p>Klar. Schreib mir, was du schon hast, und ich mache dir ein Angebot, das dazu passt.</p></details>
+</div>
+</div>
+</section>
+
+<style>
+.ct{background:var(--rose);border-top:2px solid var(--line)}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+form{background:#fff;border:2px solid var(--line);padding:clamp(22px,3vw,36px);display:grid;gap:16px}
+label{font-weight:700;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:2px solid var(--line);background:#fff;color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.cinfo>div,.finfo>div{display:flex;align-items:flex-start;gap:12px}.cinfo .ci{flex:none;margin-top:2px}.finfo .ci{flex:none;margin-top:4px}
+.cinfo{margin-top:24px;font-style:normal;font-weight:700;line-height:1.6;display:grid;gap:18px;justify-items:start}.cinfo a{text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-skip-ink:auto}.cinfo a:hover{color:var(--blue)}
+.socs{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:18px}.soc{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700;text-decoration:none}.soc i{font-size:22px;width:24px;text-align:center;color:var(--blue)}.soc:hover{color:var(--blue)}
+.ok{display:none;background:var(--lime);border:2px solid var(--line);padding:14px;font-weight:700}
+.ok.on{display:block}
+@media(max-width:820px){.ct .wrap,.row2{grid-template-columns:1fr}}
+</style>
+<section class="band ct" id="kontakt">
+<div class="wrap">
+<div><p class="tag">Kontakt</p><h2 style="margin-top:14px">Lass uns über deinen Auftritt reden</h2><p style="margin-top:20px;max-width:30em">Erzähl mir kurz von deinem Betrieb. Ich melde mich mit einem Terminvorschlag für ein kostenloses Erstgespräch.</p><address class="cinfo"><div><svg class="ci" viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" aria-hidden="true"><circle cx="16" cy="11" r="4" /> <path d="M24 15 C21 22 16 30 16 30 16 30 11 22 8 15 5 8 10 2 16 2 22 2 27 8 24 15 Z" /></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Dorfstrasse%2012%2C%208000%20Z%C3%BCrich" rel="noopener">Patrick Meier<br>Dorfstrasse 12, 8000 Zürich</a></div><div><svg class="ci" viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" aria-hidden="true"><path d="M2 26 L30 26 30 6 2 6 Z M2 6 L16 16 30 6" /></svg><a href="mailto:patrick@meierdesign.ch">patrick@meierdesign.ch</a></div><div><svg class="ci" viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="var(--blue)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" aria-hidden="true"><path d="M3 12 C3 5 10 5 16 5 22 5 29 5 29 12 29 20 22 11 22 11 L10 11 C10 11 3 20 3 12 Z M11 14 C11 14 6 19 6 28 L26 28 C26 19 21 14 21 14 L11 14 Z" /> <circle cx="16" cy="21" r="4" /></svg><a href="tel:+41123456789">012 345 67 89</a></div></address><div class="socs"><a class="soc" href="#"><i class="fa-brands fa-mastodon" aria-hidden="true"></i><span>Mastodon</span></a><a class="soc" href="#"><i class="fa-brands fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a><a class="soc" href="#"><i class="fa-brands fa-instagram" aria-hidden="true"></i><span>Instagram</span></a></div></div>
+<form id="f" novalidate>
+<div class="row2"><label for="n">Name<input id="n" name="n" autocomplete="name" required></label><label for="e">E-Mail<input id="e" name="e" type="email" autocomplete="email" required></label></div>
+<div class="row2"><label for="b">Betrieb<input id="b" name="b" placeholder="z. B. Coiffeur Muster"></label><label for="p">Interesse<select id="p" name="p"><option>Paket Start</option><option selected>Paket Auftritt</option><option>Paket Komplett</option><option>Noch unsicher</option></select></label></div>
+<label for="m">Nachricht<textarea id="m" name="m" placeholder="Was brauchst du, und bis wann?"></textarea></label>
+<button class="btn main" type="submit">Erstgespräch anfragen</button>
+<p class="ok" id="ok" role="status">Vorschau: Im Entwurf wird nichts verschickt.</p>
+</form>
+</div>
+</section>
+
+<style>
+footer{background:var(--ink);color:#fff;padding:56px max(5vw,16px) 32px;font-weight:300}
+footer .cols{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,.8fr)) minmax(0,1.4fr);gap:32px 40px}
+footer .finfo a{overflow-wrap:anywhere}
+.cinfo a[href*="maps"],.finfo a[href*="maps"]{text-decoration:none}
+footer .cols .brand{font-family:var(--fh);font-weight:400;font-size:28px;line-height:1;margin-bottom:12px}
+footer .cols p,footer address{font-size:15px;line-height:1.7;color:rgba(255,255,255,.78);font-style:normal}
+footer h2{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--lime);margin:0 0 14px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{text-decoration:none;font-size:15px;font-weight:300;color:rgba(255,255,255,.85)}
+footer a:hover{color:var(--lime)}
+footer .finfo{display:grid;gap:14px;justify-items:start}
+footer .finfo a{text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-skip-ink:auto}
+footer .fsocs{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px}
+footer .fsoc{display:inline-flex;align-items:center;gap:10px;min-height:32px}
+footer .fsoc i{font-size:18px;width:20px;text-align:center}
+footer .bot{margin-top:44px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);font-size:13px;color:rgba(255,255,255,.6)}
+@media(max-width:900px){footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}footer .cols>div:first-child{grid-column:1/-1}}
+@media(max-width:480px){footer .cols{grid-template-columns:1fr}}
+</style>
+<footer>
+<div class="wrap">
+<div class="cols">
+<div><p class="brand" style="color:#fff">Meierdesign</p><p>Logo, Drucksachen und Website für Salons, Studios und Praxen. Zum Fixpreis, aus einer Hand.</p></div>
+<nav aria-label="Angebot"><h2>Angebot</h2><ul><li><a href="#leistungen">Leistungen</a></li><li><a href="#pakete">Pakete</a></li><li><a href="#portfolio">Portfolio</a></li></ul></nav>
+<nav aria-label="Studio"><h2>Studio</h2><ul><li><a href="ueber-mich.html">Über mich</a></li><li><a href="blog.html">Blog</a></li><li><a href="#kontakt">Kontakt</a></li></ul></nav>
+<nav aria-label="Rechtliches"><h2>Rechtliches</h2><ul><li><a href="rechtliches.html#impressum">Impressum</a></li><li><a href="rechtliches.html#datenschutz">Datenschutz</a></li></ul></nav>
+<div><h2>Kontakt</h2><address class="finfo"><div><svg class="ci" viewBox="0 0 32 32" width="18" height="18" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" aria-hidden="true"><circle cx="16" cy="11" r="4" /> <path d="M24 15 C21 22 16 30 16 30 16 30 11 22 8 15 5 8 10 2 16 2 22 2 27 8 24 15 Z" /></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Dorfstrasse%2012%2C%208000%20Z%C3%BCrich" rel="noopener">Patrick Meier<br>Dorfstrasse 12<br>8000 Zürich</a></div><div><svg class="ci" viewBox="0 0 32 32" width="18" height="18" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" aria-hidden="true"><path d="M2 26 L30 26 30 6 2 6 Z M2 6 L16 16 30 6" /></svg><a href="mailto:patrick@meierdesign.ch">patrick@meierdesign.ch</a></div><div><svg class="ci" viewBox="0 0 32 32" width="18" height="18" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" aria-hidden="true"><path d="M3 12 C3 5 10 5 16 5 22 5 29 5 29 12 29 20 22 11 22 11 L10 11 C10 11 3 20 3 12 Z M11 14 C11 14 6 19 6 28 L26 28 C26 19 21 14 21 14 L11 14 Z" /> <circle cx="16" cy="21" r="4" /></svg><a href="tel:+41123456789">012 345 67 89</a></div></address><ul class="fsocs"><li><a class="fsoc" href="#"><i class="fa-brands fa-mastodon" aria-hidden="true"></i><span>Mastodon</span></a></li><li><a class="fsoc" href="#"><i class="fa-brands fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a></li><li><a class="fsoc" href="#"><i class="fa-brands fa-instagram" aria-hidden="true"></i><span>Instagram</span></a></li></ul></div>
+</div>
+<p class="bot">© 2026 Patrick Meier</p>
+</div>
+</footer>
+
+
+<script>
+{
+
+const bg=document.querySelector('.burger'),nv=document.getElementById('mainnav');
+const setNav=o=>{nv.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Menü schliessen':'Menü öffnen');};
+bg.addEventListener('click',()=>setNav(!nv.classList.contains('open')));
+nv.addEventListener('click',e=>{if(e.target.closest('a'))setNav(false);});
+nv.addEventListener('keydown',e=>{if(e.key==='Escape'){setNav(false);bg.focus();}});
+bg.addEventListener('keydown',e=>{if(e.key==='Escape')setNav(false);});
+const f=document.getElementById('f'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{e.preventDefault();ok.classList.add('on');});
+document.querySelectorAll('.pack .btn').forEach(bt=>{const go=()=>{bt.closest('.pack').querySelectorAll('li:not(.done)').forEach((li,i)=>{const pth=li.querySelector('.ck path');if(pth)pth.style.transitionDelay=(0.55+i*0.12)+'s';li.classList.add('done');});};bt.addEventListener('mouseenter',go);bt.addEventListener('focus',go);});
+document.querySelectorAll('.pack .ck path').forEach(pth=>pth.addEventListener('animationend',ev=>{if(ev.animationName==='draw')pth.closest('li').classList.add('done');}));
+}
+</script>
+</body>
+</html>
